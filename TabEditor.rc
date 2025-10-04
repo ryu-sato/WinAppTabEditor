@@ -1,0 +1,315 @@
+//Microsoft Developer Studio generated resource script.
+//
+#include "resource.h"
+
+#define APSTUDIO_READONLY_SYMBOLS
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 2 resource.
+//
+#include "afxres.h"
+
+/////////////////////////////////////////////////////////////////////////////
+#undef APSTUDIO_READONLY_SYMBOLS
+
+/////////////////////////////////////////////////////////////////////////////
+// 日本語 resources
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_JPN)
+#ifdef _WIN32
+LANGUAGE LANG_JAPANESE, SUBLANG_DEFAULT
+#pragma code_page(932)
+#endif //_WIN32
+
+#ifdef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// TEXTINCLUDE
+//
+
+1 TEXTINCLUDE DISCARDABLE 
+BEGIN
+    "resource.h\0"
+END
+
+2 TEXTINCLUDE DISCARDABLE 
+BEGIN
+    "#include ""afxres.h""\r\n"
+    "\0"
+END
+
+3 TEXTINCLUDE DISCARDABLE 
+BEGIN
+    "\r\n"
+    "\0"
+END
+
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Dialog
+//
+
+IDD_OPTION DIALOG DISCARDABLE  0, 0, 179, 89
+STYLE DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "オプション"
+FONT 9, "ＭＳ Ｐゴシック"
+BEGIN
+    DEFPUSHBUTTON   "OK",IDOK,122,7,50,14
+    PUSHBUTTON      "ｷｬﾝｾﾙ",IDCANCEL,122,24,50,14
+    GROUPBOX        "タブ",IDC_STATIC,7,7,105,29
+    EDITTEXT        IDC_TABSIZE,44,17,46,13,ES_AUTOHSCROLL
+    LTEXT           "文字数：",IDC_STATIC,13,21,25,8
+    LTEXT           "文字",IDC_STATIC,92,21,15,8
+    GROUPBOX        "表示",IDC_STATIC,7,42,122,40
+    CONTROL         "ステータスバーを表示",IDC_VIEW_STATUSBAR,"Button",
+                    BS_AUTOCHECKBOX | WS_TABSTOP,13,54,80,10
+    CONTROL         "ツールバーを表示",IDC_VIEW_TOOLBAR,"Button",
+                    BS_AUTOCHECKBOX | WS_TABSTOP,13,67,99,11
+END
+
+IDD_ABOUT DIALOG DISCARDABLE  0, 0, 202, 101
+STYLE DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "バージョン情報"
+FONT 9, "ＭＳ Ｐゴシック"
+BEGIN
+    DEFPUSHBUTTON   "OK",IDOK,69,80,50,14
+    LTEXT           "Copylight (C) all right reserve Sand",IDC_STATIC,87,28,
+                    105,8
+    LTEXT           "TabEditor Varsion - 1.0",IDC_STATIC,70,16,70,8
+    LTEXT           "E-Mail : sand@mizar.freemail.ne.jp",IDC_STATIC,62,63,99,
+                    8
+    LTEXT           "URL : http://tatsurou.portland.co.uk/",IDC_STATIC,62,53,
+                    107,8
+END
+
+IDD_TEXTINFO DIALOG DISCARDABLE  0, 0, 219, 141
+STYLE DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "テキスト情報"
+FONT 9, "ＭＳ Ｐゴシック"
+BEGIN
+    DEFPUSHBUTTON   "OK",IDOK,84,122,50,14
+    LTEXT           "[ 場所 ]",IDC_STATIC,4,25,24,8
+    LTEXT           "[ サイズ ]",IDC_STATIC,4,37,30,8
+    LTEXT           "[ 総文字数 ]",IDC_STATIC,4,49,38,8
+    LTEXT           "[ 作成日時 ]",IDC_STATIC,4,81,38,8
+    LTEXT           "[ 更新日時 ]",IDC_STATIC,4,93,38,8
+    LTEXT           "[ アクセス日時 ]",IDC_STATIC,4,105,48,8
+    LTEXT           "[ ファイル名 ]",IDC_STATIC,4,5,40,8
+    CONTROL         "",IDC_STATIC,"Static",SS_GRAYFRAME | SS_SUNKEN | 
+                    WS_DISABLED,4,20,210,1
+    EDITTEXT        IDC_FILEPATH,64,25,150,12,ES_AUTOHSCROLL | ES_READONLY | 
+                    NOT WS_BORDER | NOT WS_TABSTOP
+    EDITTEXT        IDC_FILENAME,64,5,150,12,ES_AUTOHSCROLL | ES_READONLY | 
+                    NOT WS_BORDER | NOT WS_TABSTOP
+    EDITTEXT        IDC_FILESIZE,64,37,150,12,ES_AUTOHSCROLL | ES_READONLY | 
+                    NOT WS_BORDER | NOT WS_TABSTOP
+    EDITTEXT        IDC_FILELENGTH,64,49,150,12,ES_AUTOHSCROLL | ES_READONLY | 
+                    NOT WS_BORDER | NOT WS_TABSTOP
+    EDITTEXT        IDC_FILECREATEDATE,64,81,150,12,ES_AUTOHSCROLL | 
+                    ES_READONLY | NOT WS_BORDER | NOT WS_TABSTOP
+    EDITTEXT        IDC_FILEUPDATE,64,93,150,12,ES_AUTOHSCROLL | ES_READONLY | 
+                    NOT WS_BORDER | NOT WS_TABSTOP
+    EDITTEXT        IDC_FILEACCESSDATE,64,105,150,12,ES_AUTOHSCROLL | 
+                    ES_READONLY | NOT WS_BORDER | NOT WS_TABSTOP
+    LTEXT           "[ 行数 ]",IDC_STATIC,4,61,24,8
+    EDITTEXT        IDC_FILELINECOUNT,64,61,150,12,ES_AUTOHSCROLL | 
+                    ES_READONLY | NOT WS_BORDER | NOT WS_TABSTOP
+    CONTROL         "",IDC_STATIC,"Static",SS_GRAYFRAME | SS_SUNKEN | 
+                    WS_DISABLED,4,76,210,1
+END
+
+IDD_MOVEPLACE DIALOG DISCARDABLE  0, 0, 146, 101
+STYLE DS_MODALFRAME | WS_POPUP | WS_CAPTION | WS_SYSMENU
+CAPTION "指定位置に移動"
+FONT 9, "ＭＳ Ｐゴシック"
+BEGIN
+    DEFPUSHBUTTON   "OK",IDOK,17,80,50,14
+    PUSHBUTTON      "ｷｬﾝｾﾙ",IDCANCEL,78,80,50,14
+    EDITTEXT        IDC_MOVELINE,26,13,107,13,ES_AUTOHSCROLL
+    LTEXT           "行：",IDC_STATIC,13,15,11,8
+    LTEXT           "桁：",IDC_STATIC,13,47,11,8
+    LTEXT           "/",IDC_STATIC,39,29,8,8
+    EDITTEXT        IDC_LINECOUNT,48,29,91,12,ES_AUTOHSCROLL | ES_READONLY | 
+                    NOT WS_BORDER | NOT WS_TABSTOP
+    LTEXT           "/",IDC_STATIC,39,61,8,8
+    EDITTEXT        IDC_ROWCOUNT,49,61,90,12,ES_AUTOHSCROLL | ES_READONLY | 
+                    NOT WS_BORDER | NOT WS_TABSTOP
+    EDITTEXT        IDC_MOVEROW,26,45,107,13,ES_AUTOHSCROLL
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Menu
+//
+
+EDITORMENU MENU DISCARDABLE 
+BEGIN
+    POPUP "ファイル(&F)"
+    BEGIN
+        MENUITEM "新規作成(&N)",                IDM_FILE_NEW
+        MENUITEM "開く(&O)...",                 IDM_FILE_OPEN
+        MENUITEM "上書き保存(&S)",              IDM_FILE_SAVE
+        MENUITEM "名前を付けて保存(&A)...",     IDM_FILE_SAVEAS
+        MENUITEM "全て保存(&V)",                IDM_FILE_ALLSAVE
+        MENUITEM SEPARATOR
+        MENUITEM "最近使ったファイル(&Z)",      IDM_FILE_LATELY
+        MENUITEM SEPARATOR
+        MENUITEM "閉じる(&C)",                  IDM_FILE_CLOSE
+        MENUITEM "すべて閉じる(&Q)",            IDM_FILE_ALLCLOSE
+        MENUITEM SEPARATOR
+        MENUITEM "終了(&X)",                    IDM_APP_END
+    END
+    POPUP "編集(&E)"
+    BEGIN
+        MENUITEM "元に戻す(&U)\tCtrl+Z",        IDM_EDIT_UNDO
+        MENUITEM SEPARATOR
+        MENUITEM "切り取り(&T)\tCtrl+X",        IDM_EDIT_CUT
+        MENUITEM "コピー(&C)\tCtrl+C",          IDM_EDIT_COPY
+        MENUITEM "貼り付け(&P)\tCtrl+V",        IDM_EDIT_PASTE
+        MENUITEM "削除(&L)\tDel",               IDM_EDIT_DEL
+        MENUITEM SEPARATOR
+        MENUITEM "すべて選択(&A)",              IDM_EDIT_ALLSELECT
+    END
+    POPUP "検索(&S)"
+    BEGIN
+        MENUITEM "検索(&F)...",                 IDM_FIND
+        MENUITEM "次を検索(&N)",                IDM_FIND_NEXT
+        MENUITEM "指定位置に移動",              IDM_MOVEPLACE
+    END
+    POPUP "表示(&V)"
+    BEGIN
+        MENUITEM "ツールバー(&T)",              IDM_VIEW_TOOLBAR
+        MENUITEM "ステータスバー",              IDM_VIEW_STATUSBAR
+        MENUITEM SEPARATOR
+        MENUITEM "常に手前に表示",              IDM_VIEW_TOPMOST
+        MENUITEM SEPARATOR
+        MENUITEM "テキスト情報",                IDM_VIEW_TEXTINFO
+        MENUITEM SEPARATOR
+        MENUITEM "オプション(&O)...",           IDM_VIEW_OPTION
+        MENUITEM "フォント(&F)...",             IDM_VIEW_FONT
+    END
+    POPUP "ヘルプ(&H)"
+    BEGIN
+        MENUITEM "バージョン情報(&A)...",       IDM_APP_ABOUT
+    END
+END
+
+IDR_POPUP MENU DISCARDABLE 
+BEGIN
+    POPUP "NULL"
+    BEGIN
+        MENUITEM "開く",                        IDM_FILE_OPEN
+        MENUITEM "閉じる",                      IDM_FILE_CLOSE
+        MENUITEM "すべて閉じる",                IDM_FILE_ALLCLOSE
+        MENUITEM "終了",                        IDM_APP_END
+    END
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Accelerator
+//
+
+IDR_ACCELERATOR ACCELERATORS DISCARDABLE 
+BEGIN
+    "A",            IDM_EDIT_ALLSELECT,     VIRTKEY, CONTROL, NOINVERT
+    "N",            IDM_FILE_NEW,           VIRTKEY, CONTROL, NOINVERT
+    "O",            IDM_FILE_OPEN,          VIRTKEY, CONTROL, NOINVERT
+    "Q",            IDM_TABMOVE,            VIRTKEY, CONTROL, NOINVERT
+    "S",            IDM_FILE_SAVE,          VIRTKEY, CONTROL, NOINVERT
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Icon
+//
+
+// Icon with lowest ID value placed first to ensure application icon
+// remains consistent on all systems.
+IDI_MAINFRAME           ICON    DISCARDABLE     "res\\editor.ico"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Bitmap
+//
+
+IDB_TEXT                BITMAP  DISCARDABLE     "res\\text.bmp"
+IDB_PENCIL              BITMAP  DISCARDABLE     "res\\pencil.bmp"
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// DESIGNINFO
+//
+
+#ifdef APSTUDIO_INVOKED
+GUIDELINES DESIGNINFO DISCARDABLE 
+BEGIN
+    "IDD_ABOUT", DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 195
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 94
+    END
+
+    "IDD_TEXTINFO", DIALOG
+    BEGIN
+        LEFTMARGIN, 4
+        RIGHTMARGIN, 214
+        TOPMARGIN, 5
+        BOTTOMMARGIN, 136
+    END
+
+    "IDD_MOVEPLACE", DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 139
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 94
+    END
+END
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// String Table
+//
+
+STRINGTABLE DISCARDABLE 
+BEGIN
+    IDM_FILE_NEW            "新規ファイル"
+    IDM_FILE_OPEN           "開く"
+    IDM_FILE_CLOSE          "閉じる"
+    IDM_EDIT_CUT            "切り取る"
+    IDM_EDIT_COPY           "コピー"
+    IDM_EDIT_PASTE          "貼り付け"
+END
+
+STRINGTABLE DISCARDABLE 
+BEGIN
+    IDM_FILE_SAVEAS         "名前をつけて保存"
+    IDM_FIND                "検索"
+END
+
+#endif    // 日本語 resources
+/////////////////////////////////////////////////////////////////////////////
+
+
+
+#ifndef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 3 resource.
+//
+
+
+/////////////////////////////////////////////////////////////////////////////
+#endif    // not APSTUDIO_INVOKED
+
